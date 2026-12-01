@@ -1,348 +1,1043 @@
 {
-  "campos_de_factura": [
-    {
-      "indicador": "todos",
-      "titulo": "Todos los campos",
-      "unidad": "comprobaciones",
-      "referencias": 738,
-      "series": {
-        "Original": {
-          "aciertos": 607,
-          "porcentaje": 82.25
-        },
-        "Offline 3 nov": {
-          "aciertos": 497,
-          "porcentaje": 67.34
-        },
-        "Offline IVA 6 nov": {
-          "aciertos": 616,
-          "porcentaje": 83.47
-        },
-        "Offline 27 nov": {
-          "aciertos": 641,
-          "porcentaje": 86.86
-        }
-      }
-    },
-    {
-      "indicador": "numero",
-      "titulo": "Número de factura",
-      "unidad": "comprobaciones",
-      "referencias": 24,
-      "series": {
-        "Original": {
-          "aciertos": 18,
-          "porcentaje": 75.0
-        },
-        "Offline 3 nov": {
-          "aciertos": 21,
-          "porcentaje": 87.5
-        },
-        "Offline IVA 6 nov": {
-          "aciertos": 23,
-          "porcentaje": 95.83
-        },
-        "Offline 27 nov": {
-          "aciertos": 24,
-          "porcentaje": 100.0
-        }
-      }
-    },
-    {
-      "indicador": "total_iva",
-      "titulo": "Total de IVA",
-      "unidad": "comprobaciones",
-      "referencias": 24,
-      "series": {
-        "Original": {
-          "aciertos": 23,
-          "porcentaje": 95.83
-        },
-        "Offline 3 nov": {
-          "aciertos": 5,
-          "porcentaje": 20.83
-        },
-        "Offline IVA 6 nov": {
-          "aciertos": 21,
-          "porcentaje": 87.5
-        },
-        "Offline 27 nov": {
-          "aciertos": 24,
-          "porcentaje": 100.0
-        }
-      }
-    },
-    {
-      "indicador": "recargo",
-      "titulo": "Recargo de equivalencia",
-      "unidad": "comprobaciones",
-      "referencias": 18,
-      "series": {
-        "Original": {
-          "aciertos": 15,
-          "porcentaje": 83.33
-        },
-        "Offline 3 nov": {
-          "aciertos": 0,
-          "porcentaje": 0.0
-        },
-        "Offline IVA 6 nov": {
-          "aciertos": 12,
-          "porcentaje": 66.67
-        },
-        "Offline 27 nov": {
-          "aciertos": 18,
-          "porcentaje": 100.0
-        }
-      }
-    }
-  ],
-  "lectura_en_posicion": [
-    {
-      "indicador": "palabras",
-      "titulo": "Todas las palabras",
-      "unidad": "palabras",
-      "referencias": 34854,
-      "series": {
-        "Original": {
-          "aciertos": 34121,
-          "porcentaje": 97.9
-        },
-        "Offline 3 nov": {
-          "aciertos": 31331,
-          "porcentaje": 89.89
-        },
-        "Offline IVA 6 nov": {
-          "aciertos": 32438,
-          "porcentaje": 93.07
-        },
-        "Offline 27 nov": {
-          "aciertos": 34379,
-          "porcentaje": 98.64
-        }
-      }
-    },
-    {
-      "indicador": "con_cifra",
-      "titulo": "Palabras con alguna cifra",
-      "unidad": "palabras",
-      "referencias": 4146,
-      "series": {
-        "Original": {
-          "aciertos": 3955,
-          "porcentaje": 95.39
-        },
-        "Offline 3 nov": {
-          "aciertos": 3393,
-          "porcentaje": 81.84
-        },
-        "Offline IVA 6 nov": {
-          "aciertos": 3458,
-          "porcentaje": 83.41
-        },
-        "Offline 27 nov": {
-          "aciertos": 4016,
-          "porcentaje": 96.86
-        }
-      }
-    },
-    {
-      "indicador": "con_tilde",
-      "titulo": "Palabras con tilde o eñe",
-      "unidad": "palabras",
-      "referencias": 3678,
-      "series": {
-        "Original": {
-          "aciertos": 3364,
-          "porcentaje": 91.46
-        },
-        "Offline 3 nov": {
-          "aciertos": 3205,
-          "porcentaje": 87.14
-        },
-        "Offline IVA 6 nov": {
-          "aciertos": 3286,
-          "porcentaje": 89.34
-        },
-        "Offline 27 nov": {
-          "aciertos": 3561,
-          "porcentaje": 96.82
-        }
-      }
-    },
-    {
-      "indicador": "fax",
-      "titulo": "Palabras en los faxes",
-      "unidad": "palabras",
-      "referencias": 5809,
-      "series": {
-        "Original": {
-          "aciertos": 5298,
-          "porcentaje": 91.2
-        },
-        "Offline 3 nov": {
-          "aciertos": 4804,
-          "porcentaje": 82.7
-        },
-        "Offline IVA 6 nov": {
-          "aciertos": 5037,
-          "porcentaje": 86.71
-        },
-        "Offline 27 nov": {
-          "aciertos": 5617,
-          "porcentaje": 96.69
-        }
-      }
-    }
-  ],
-  "valores_en_el_texto": [
-    {
-      "indicador": "valores_presentes",
-      "titulo": "Valores completos presentes",
-      "unidad": "valores",
-      "referencias": 2844,
-      "series": {
-        "Original": {
-          "aciertos": 2687,
-          "porcentaje": 94.48
-        },
-        "Offline 3 nov": {
-          "aciertos": 2618,
-          "porcentaje": 92.05
-        },
-        "Offline IVA 6 nov": {
-          "aciertos": 2657,
-          "porcentaje": 93.42
-        },
-        "Offline 27 nov": {
-          "aciertos": 2793,
-          "porcentaje": 98.21
-        }
-      }
-    },
-    {
-      "indicador": "importes_presentes",
-      "titulo": "Importes completos presentes",
-      "unidad": "importes",
-      "referencias": 678,
-      "series": {
-        "Original": {
-          "aciertos": 611,
-          "porcentaje": 90.12
-        },
-        "Offline 3 nov": {
-          "aciertos": 591,
-          "porcentaje": 87.17
-        },
-        "Offline IVA 6 nov": {
-          "aciertos": 597,
-          "porcentaje": 88.05
-        },
-        "Offline 27 nov": {
-          "aciertos": 646,
-          "porcentaje": 95.28
-        }
-      }
-    },
-    {
-      "indicador": "cifras_inventadas",
-      "titulo": "Cifras inventadas",
-      "unidad": "recuento",
-      "series": {
-        "Original": 184,
-        "Offline 3 nov": 309,
-        "Offline IVA 6 nov": 306,
-        "Offline 27 nov": 109
-      }
-    },
-    {
-      "indicador": "pdf_con_cifras_inventadas",
-      "titulo": "PDF con cifras inventadas",
-      "unidad": "recuento",
-      "series": {
-        "Original": 48,
-        "Offline 3 nov": 57,
-        "Offline IVA 6 nov": 55,
-        "Offline 27 nov": 30
-      }
-    }
-  ],
-  "campos_de_factura_segun_puntuacion_del_ensayo": {
-    "Original": {
-      "correctas": 607,
-      "comprobaciones_puntuadas": 738,
-      "porcentaje": 82.25
-    },
-    "Offline 3 nov": {
-      "correctas": 497,
-      "comprobaciones_puntuadas": 730,
-      "porcentaje": 68.08
-    },
-    "Offline IVA 6 nov": {
-      "correctas": 616,
-      "comprobaciones_puntuadas": 738,
-      "porcentaje": 83.47
-    },
-    "Offline 27 nov": {
-      "correctas": 641,
-      "comprobaciones_puntuadas": 738,
-      "porcentaje": 86.86
-    }
+  "serie": "local_27_nov",
+  "fecha": "2026-11-27",
+  "global": {
+    "documentos": 114,
+    "palabras": 34854,
+    "acierto_palabras": 0.986372,
+    "acierto_ignorando_tildes": 0.987835,
+    "recuperacion_cualquier_orden": 0.987405,
+    "wer": 0.058587,
+    "cer_aprox": 0.051829,
+    "acierto_solo_letras": 0.988592,
+    "acierto_numeros": 0.968644,
+    "acierto_con_tilde": 0.968189,
+    "correcto": 34379,
+    "tilde_mayuscula": 51,
+    "sustituido": 333,
+    "omitido": 91,
+    "insertadas": 1567,
+    "inventadas": 1051,
+    "cifras_inventadas": 109,
+    "docs_con_cifras_inventadas": 30,
+    "docs_sin_resultado": 0,
+    "docs_requieren_revision": 70,
+    "segundos_mediana": 26.755,
+    "segundos_media": 30.977,
+    "segundos_por_pagina_mediana": 22.594
   },
-  "campos_correctos_por_calidad_porcentaje": {
+  "por_calidad": {
     "limpia": {
-      "Original": 82.93,
-      "Offline IVA 6 nov": 86.99,
-      "Offline 27 nov": 86.99
+      "documentos": 19,
+      "palabras": 5809,
+      "acierto_palabras": 0.996041,
+      "acierto_ignorando_tildes": 0.996041,
+      "recuperacion_cualquier_orden": 0.996213,
+      "wer": 0.04648,
+      "cer_aprox": 0.043343,
+      "acierto_solo_letras": 0.99561,
+      "acierto_numeros": 0.998553,
+      "acierto_con_tilde": 0.991843,
+      "correcto": 5786,
+      "tilde_mayuscula": 0,
+      "sustituido": 21,
+      "omitido": 2,
+      "insertadas": 247,
+      "inventadas": 167,
+      "cifras_inventadas": 2,
+      "docs_con_cifras_inventadas": 1,
+      "docs_sin_resultado": 0,
+      "docs_requieren_revision": 6,
+      "segundos_mediana": 27.384,
+      "segundos_media": 30.328,
+      "segundos_por_pagina_mediana": 22.152
     },
     "escaneo": {
-      "Original": 78.86,
-      "Offline IVA 6 nov": 86.99,
-      "Offline 27 nov": 86.99
+      "documentos": 19,
+      "palabras": 5809,
+      "acierto_palabras": 0.994147,
+      "acierto_ignorando_tildes": 0.994147,
+      "recuperacion_cualquier_orden": 0.99518,
+      "wer": 0.049923,
+      "cer_aprox": 0.046749,
+      "acierto_solo_letras": 0.994612,
+      "acierto_numeros": 0.98987,
+      "acierto_con_tilde": 0.986949,
+      "correcto": 5775,
+      "tilde_mayuscula": 0,
+      "sustituido": 32,
+      "omitido": 2,
+      "insertadas": 256,
+      "inventadas": 180,
+      "cifras_inventadas": 3,
+      "docs_con_cifras_inventadas": 2,
+      "docs_sin_resultado": 0,
+      "docs_requieren_revision": 12,
+      "segundos_mediana": 27.53,
+      "segundos_media": 33.492,
+      "segundos_por_pagina_mediana": 27.2
     },
     "fotocopia": {
-      "Original": 82.93,
-      "Offline IVA 6 nov": 86.99,
-      "Offline 27 nov": 86.99
+      "documentos": 19,
+      "palabras": 5809,
+      "acierto_palabras": 0.993114,
+      "acierto_ignorando_tildes": 0.993286,
+      "recuperacion_cualquier_orden": 0.994147,
+      "wer": 0.049923,
+      "cer_aprox": 0.047118,
+      "acierto_solo_letras": 0.993614,
+      "acierto_numeros": 0.988423,
+      "acierto_con_tilde": 0.988581,
+      "correcto": 5769,
+      "tilde_mayuscula": 1,
+      "sustituido": 37,
+      "omitido": 2,
+      "insertadas": 250,
+      "inventadas": 175,
+      "cifras_inventadas": 4,
+      "docs_con_cifras_inventadas": 2,
+      "docs_sin_resultado": 0,
+      "docs_requieren_revision": 9,
+      "segundos_mediana": 27.016,
+      "segundos_media": 30.484,
+      "segundos_por_pagina_mediana": 22.19
     },
     "foto": {
-      "Original": 82.93,
-      "Offline IVA 6 nov": 86.99,
-      "Offline 27 nov": 86.99
+      "documentos": 19,
+      "palabras": 5809,
+      "acierto_palabras": 0.993975,
+      "acierto_ignorando_tildes": 0.993975,
+      "recuperacion_cualquier_orden": 0.994836,
+      "wer": 0.050095,
+      "cer_aprox": 0.046891,
+      "acierto_solo_letras": 0.994612,
+      "acierto_numeros": 0.988423,
+      "acierto_con_tilde": 0.988581,
+      "correcto": 5774,
+      "tilde_mayuscula": 0,
+      "sustituido": 33,
+      "omitido": 2,
+      "insertadas": 256,
+      "inventadas": 180,
+      "cifras_inventadas": 2,
+      "docs_con_cifras_inventadas": 1,
+      "docs_sin_resultado": 0,
+      "docs_requieren_revision": 8,
+      "segundos_mediana": 25.969,
+      "segundos_media": 31.828,
+      "segundos_por_pagina_mediana": 25.834
     },
     "escaneo_malo": {
-      "Original": 84.55,
-      "Offline IVA 6 nov": 78.05,
-      "Offline 27 nov": 86.18
+      "documentos": 19,
+      "palabras": 5809,
+      "acierto_palabras": 0.974006,
+      "acierto_ignorando_tildes": 0.977965,
+      "recuperacion_cualquier_orden": 0.97435,
+      "wer": 0.042348,
+      "cer_aprox": 0.032046,
+      "acierto_solo_letras": 0.980243,
+      "acierto_numeros": 0.926194,
+      "acierto_con_tilde": 0.934747,
+      "correcto": 5658,
+      "tilde_mayuscula": 23,
+      "sustituido": 48,
+      "omitido": 80,
+      "insertadas": 95,
+      "inventadas": 67,
+      "cifras_inventadas": 19,
+      "docs_con_cifras_inventadas": 9,
+      "docs_sin_resultado": 0,
+      "docs_requieren_revision": 18,
+      "segundos_mediana": 27.445,
+      "segundos_media": 30.556,
+      "segundos_por_pagina_mediana": 25.985
     },
     "fax": {
-      "Original": 81.3,
-      "Offline IVA 6 nov": 74.8,
-      "Offline 27 nov": 86.99
+      "documentos": 19,
+      "palabras": 5809,
+      "acierto_palabras": 0.966948,
+      "acierto_ignorando_tildes": 0.971596,
+      "recuperacion_cualquier_orden": 0.969702,
+      "wer": 0.112756,
+      "cer_aprox": 0.094831,
+      "acierto_solo_letras": 0.97286,
+      "acierto_numeros": 0.920405,
+      "acierto_con_tilde": 0.918434,
+      "correcto": 5617,
+      "tilde_mayuscula": 27,
+      "sustituido": 162,
+      "omitido": 3,
+      "insertadas": 463,
+      "inventadas": 282,
+      "cifras_inventadas": 79,
+      "docs_con_cifras_inventadas": 15,
+      "docs_sin_resultado": 0,
+      "docs_requieren_revision": 17,
+      "segundos_mediana": 25.743,
+      "segundos_media": 29.176,
+      "segundos_por_pagina_mediana": 21.608
     }
   },
-  "tasa_de_error_por_palabra_porcentaje": {
-    "Original": 2.32,
-    "Offline 3 nov": 11.9,
-    "Offline IVA 6 nov": 8.97,
-    "Offline 27 nov": 5.86
+  "por_tipo_de_documento": {
+    "escrito": {
+      "documentos": 90,
+      "palabras": 31728,
+      "acierto_palabras": 0.986353,
+      "acierto_ignorando_tildes": 0.98796,
+      "recuperacion_cualquier_orden": 0.987235,
+      "wer": 0.054652,
+      "cer_aprox": 0.047315,
+      "acierto_solo_letras": 0.988592,
+      "acierto_numeros": 0.962661,
+      "acierto_con_tilde": 0.967521,
+      "correcto": 31295,
+      "tilde_mayuscula": 51,
+      "sustituido": 306,
+      "omitido": 76,
+      "insertadas": 1301,
+      "inventadas": 882,
+      "cifras_inventadas": 77,
+      "docs_con_cifras_inventadas": 21,
+      "docs_sin_resultado": 0,
+      "docs_requieren_revision": 62,
+      "segundos_mediana": 26.288,
+      "segundos_media": 27.758,
+      "segundos_por_pagina_mediana": 22.098
+    },
+    "factura": {
+      "documentos": 24,
+      "palabras": 3126,
+      "acierto_palabras": 0.986564,
+      "acierto_ignorando_tildes": 0.986564,
+      "recuperacion_cualquier_orden": 0.989123,
+      "wer": 0.098528,
+      "cer_aprox": 0.101804,
+      "acierto_solo_letras": 0.988584,
+      "acierto_numeros": 0.983333,
+      "acierto_con_tilde": 0.982143,
+      "correcto": 3084,
+      "tilde_mayuscula": 0,
+      "sustituido": 27,
+      "omitido": 15,
+      "insertadas": 266,
+      "inventadas": 169,
+      "cifras_inventadas": 32,
+      "docs_con_cifras_inventadas": 9,
+      "docs_sin_resultado": 0,
+      "docs_requieren_revision": 8,
+      "segundos_mediana": 48.632,
+      "segundos_media": 43.052,
+      "segundos_por_pagina_mediana": 48.632
+    }
   },
-  "palabras_insertadas": {
-    "Original": 75,
-    "Offline 3 nov": 624,
-    "Offline IVA 6 nov": 711,
-    "Offline 27 nov": 1567
+  "por_tamano_de_letra": {
+    "factura": {
+      "documentos": 24,
+      "palabras": 3126,
+      "acierto_palabras": 0.986564,
+      "acierto_ignorando_tildes": 0.986564,
+      "recuperacion_cualquier_orden": 0.989123,
+      "wer": 0.098528,
+      "cer_aprox": 0.101804,
+      "acierto_solo_letras": 0.988584,
+      "acierto_numeros": 0.983333,
+      "acierto_con_tilde": 0.982143,
+      "correcto": 3084,
+      "tilde_mayuscula": 0,
+      "sustituido": 27,
+      "omitido": 15,
+      "insertadas": 266,
+      "inventadas": 169,
+      "cifras_inventadas": 32,
+      "docs_con_cifras_inventadas": 9,
+      "docs_sin_resultado": 0,
+      "docs_requieren_revision": 8,
+      "segundos_mediana": 48.632,
+      "segundos_media": 43.052,
+      "segundos_por_pagina_mediana": 48.632
+    },
+    "grande": {
+      "documentos": 30,
+      "palabras": 10686,
+      "acierto_palabras": 0.990923,
+      "acierto_ignorando_tildes": 0.991765,
+      "recuperacion_cualquier_orden": 0.991671,
+      "wer": 0.059517,
+      "cer_aprox": 0.052804,
+      "acierto_solo_letras": 0.993905,
+      "acierto_numeros": 0.961538,
+      "acierto_con_tilde": 0.971939,
+      "correcto": 10589,
+      "tilde_mayuscula": 9,
+      "sustituido": 55,
+      "omitido": 33,
+      "insertadas": 539,
+      "inventadas": 384,
+      "cifras_inventadas": 7,
+      "docs_con_cifras_inventadas": 5,
+      "docs_sin_resultado": 0,
+      "docs_requieren_revision": 20,
+      "segundos_mediana": 26.755,
+      "segundos_media": 28.661,
+      "segundos_por_pagina_mediana": 13.378
+    },
+    "normal": {
+      "documentos": 30,
+      "palabras": 10560,
+      "acierto_palabras": 0.986174,
+      "acierto_ignorando_tildes": 0.987311,
+      "recuperacion_cualquier_orden": 0.987027,
+      "wer": 0.042614,
+      "cer_aprox": 0.036827,
+      "acierto_solo_letras": 0.987921,
+      "acierto_numeros": 0.966874,
+      "acierto_con_tilde": 0.974695,
+      "correcto": 10414,
+      "tilde_mayuscula": 12,
+      "sustituido": 101,
+      "omitido": 33,
+      "insertadas": 304,
+      "inventadas": 202,
+      "cifras_inventadas": 26,
+      "docs_con_cifras_inventadas": 7,
+      "docs_sin_resultado": 0,
+      "docs_requieren_revision": 22,
+      "segundos_mediana": 22.495,
+      "segundos_media": 27.044,
+      "segundos_por_pagina_mediana": 22.495
+    },
+    "pequena": {
+      "documentos": 30,
+      "palabras": 10482,
+      "acierto_palabras": 0.981874,
+      "acierto_ignorando_tildes": 0.984736,
+      "recuperacion_cualquier_orden": 0.982923,
+      "wer": 0.06182,
+      "cer_aprox": 0.05231,
+      "acierto_solo_letras": 0.983868,
+      "acierto_numeros": 0.959627,
+      "acierto_con_tilde": 0.956229,
+      "correcto": 10292,
+      "tilde_mayuscula": 30,
+      "sustituido": 150,
+      "omitido": 10,
+      "insertadas": 458,
+      "inventadas": 296,
+      "cifras_inventadas": 44,
+      "docs_con_cifras_inventadas": 9,
+      "docs_sin_resultado": 0,
+      "docs_requieren_revision": 20,
+      "segundos_mediana": 26.395,
+      "segundos_media": 27.568,
+      "segundos_por_pagina_mediana": 26.395
+    }
   },
-  "diferencia_en_palabras_offline_27_nov_menos_original": {
-    "puntos_porcentuales": 0.74,
-    "intervalo_95_por_documento_fuente": [
-      0.37,
-      1.17
+  "por_tipo_de_dato": {
+    "cantidad": {
+      "n": 378,
+      "posicional": 0.986772,
+      "presente": 0.986772,
+      "por_variante": {
+        "limpia": 1.0,
+        "escaneo": 1.0,
+        "fotocopia": 1.0,
+        "foto": 1.0,
+        "escaneo_malo": 1.0,
+        "fax": 0.920635
+      }
+    },
+    "codigo_postal": {
+      "n": 72,
+      "posicional": 1.0,
+      "presente": 1.0,
+      "por_variante": {
+        "limpia": 1.0,
+        "escaneo": 1.0,
+        "fotocopia": 1.0,
+        "foto": 1.0,
+        "escaneo_malo": 1.0,
+        "fax": 1.0
+      }
+    },
+    "concepto": {
+      "n": 144,
+      "posicional": 0.965278,
+      "presente": 0.972222,
+      "por_variante": {
+        "limpia": 1.0,
+        "escaneo": 1.0,
+        "fotocopia": 1.0,
+        "foto": 1.0,
+        "escaneo_malo": 0.958333,
+        "fax": 0.875
+      }
+    },
+    "ejercicio": {
+      "n": 108,
+      "posicional": 1.0,
+      "presente": 1.0,
+      "por_variante": {
+        "limpia": 1.0,
+        "escaneo": 1.0,
+        "fotocopia": 1.0,
+        "foto": 1.0,
+        "escaneo_malo": 1.0,
+        "fax": 1.0
+      }
+    },
+    "email": {
+      "n": 54,
+      "posicional": 0.981481,
+      "presente": 0.981481,
+      "por_variante": {
+        "limpia": 1.0,
+        "escaneo": 1.0,
+        "fotocopia": 1.0,
+        "foto": 1.0,
+        "escaneo_malo": 1.0,
+        "fax": 0.888889
+      }
+    },
+    "fecha": {
+      "n": 288,
+      "posicional": 0.996528,
+      "presente": 1.0,
+      "por_variante": {
+        "limpia": 1.0,
+        "escaneo": 1.0,
+        "fotocopia": 1.0,
+        "foto": 1.0,
+        "escaneo_malo": 1.0,
+        "fax": 1.0
+      }
+    },
+    "hora": {
+      "n": 36,
+      "posicional": 1.0,
+      "presente": 1.0,
+      "por_variante": {
+        "limpia": 1.0,
+        "escaneo": 1.0,
+        "fotocopia": 1.0,
+        "foto": 1.0,
+        "escaneo_malo": 1.0,
+        "fax": 1.0
+      }
+    },
+    "iban": {
+      "n": 90,
+      "posicional": 1.0,
+      "presente": 1.0,
+      "por_variante": {
+        "limpia": 1.0,
+        "escaneo": 1.0,
+        "fotocopia": 1.0,
+        "foto": 1.0,
+        "escaneo_malo": 1.0,
+        "fax": 1.0
+      }
+    },
+    "importe": {
+      "n": 678,
+      "posicional": 0.952802,
+      "presente": 0.952802,
+      "por_variante": {
+        "limpia": 1.0,
+        "escaneo": 1.0,
+        "fotocopia": 0.99115,
+        "foto": 1.0,
+        "escaneo_malo": 0.929204,
+        "fax": 0.79646
+      }
+    },
+    "nif": {
+      "n": 186,
+      "posicional": 1.0,
+      "presente": 1.0,
+      "por_variante": {
+        "limpia": 1.0,
+        "escaneo": 1.0,
+        "fotocopia": 1.0,
+        "foto": 1.0,
+        "escaneo_malo": 1.0,
+        "fax": 1.0
+      }
+    },
+    "nombre": {
+      "n": 42,
+      "posicional": 0.97619,
+      "presente": 0.97619,
+      "por_variante": {
+        "limpia": 1.0,
+        "escaneo": 1.0,
+        "fotocopia": 1.0,
+        "foto": 1.0,
+        "escaneo_malo": 1.0,
+        "fax": 0.857143
+      }
+    },
+    "numero_factura": {
+      "n": 96,
+      "posicional": 0.989583,
+      "presente": 0.989583,
+      "por_variante": {
+        "limpia": 1.0,
+        "escaneo": 1.0,
+        "fotocopia": 1.0,
+        "foto": 1.0,
+        "escaneo_malo": 0.9375,
+        "fax": 1.0
+      }
+    },
+    "periodo": {
+      "n": 36,
+      "posicional": 1.0,
+      "presente": 1.0,
+      "por_variante": {
+        "limpia": 1.0,
+        "escaneo": 1.0,
+        "fotocopia": 1.0,
+        "foto": 1.0,
+        "escaneo_malo": 1.0,
+        "fax": 1.0
+      }
+    },
+    "porcentaje": {
+      "n": 276,
+      "posicional": 0.974638,
+      "presente": 0.974638,
+      "por_variante": {
+        "limpia": 1.0,
+        "escaneo": 1.0,
+        "fotocopia": 1.0,
+        "foto": 1.0,
+        "escaneo_malo": 0.978261,
+        "fax": 0.869565
+      }
+    },
+    "precio": {
+      "n": 126,
+      "posicional": 1.0,
+      "presente": 1.0,
+      "por_variante": {
+        "limpia": 1.0,
+        "escaneo": 1.0,
+        "fotocopia": 1.0,
+        "foto": 1.0,
+        "escaneo_malo": 1.0,
+        "fax": 1.0
+      }
+    },
+    "referencia": {
+      "n": 180,
+      "posicional": 1.0,
+      "presente": 1.0,
+      "por_variante": {
+        "limpia": 1.0,
+        "escaneo": 1.0,
+        "fotocopia": 1.0,
+        "foto": 1.0,
+        "escaneo_malo": 1.0,
+        "fax": 1.0
+      }
+    },
+    "telefono": {
+      "n": 54,
+      "posicional": 1.0,
+      "presente": 1.0,
+      "por_variante": {
+        "limpia": 1.0,
+        "escaneo": 1.0,
+        "fotocopia": 1.0,
+        "foto": 1.0,
+        "escaneo_malo": 1.0,
+        "fax": 1.0
+      }
+    }
+  },
+  "entidades_presentes_global": {
+    "nube": {
+      "presentes": 2687,
+      "total": 2844,
+      "proporcion": 0.944796
+    },
+    "local_inicial": {
+      "presentes": 2618,
+      "total": 2844,
+      "proporcion": 0.920534
+    },
+    "local_iva_verificado": {
+      "presentes": 2657,
+      "total": 2844,
+      "proporcion": 0.934248
+    },
+    "local_27_nov": {
+      "presentes": 2793,
+      "total": 2844,
+      "proporcion": 0.982068
+    }
+  },
+  "facturas_json": {
+    "global": 0.868564,
+    "n": 738,
+    "por_variante": {
+      "limpia": 0.869919,
+      "escaneo": 0.869919,
+      "fotocopia": 0.869919,
+      "foto": 0.869919,
+      "escaneo_malo": 0.861789,
+      "fax": 0.869919
+    },
+    "por_campo": {
+      "base_imponible": {
+        "n": 24,
+        "acierto": 1.0,
+        "ausente": 0,
+        "incorrecto": 0
+      },
+      "desglose.*.base": {
+        "n": 48,
+        "acierto": 0.875,
+        "ausente": 6,
+        "incorrecto": 0
+      },
+      "desglose.*.cuota": {
+        "n": 48,
+        "acierto": 0.875,
+        "ausente": 6,
+        "incorrecto": 0
+      },
+      "desglose.*.recargo": {
+        "n": 18,
+        "acierto": 1.0,
+        "ausente": 0,
+        "incorrecto": 0
+      },
+      "emisor.nif": {
+        "n": 24,
+        "acierto": 1.0,
+        "ausente": 0,
+        "incorrecto": 0
+      },
+      "fecha": {
+        "n": 24,
+        "acierto": 0.958333,
+        "ausente": 1,
+        "incorrecto": 0
+      },
+      "lineas.*.cantidad": {
+        "n": 144,
+        "acierto": 0.708333,
+        "ausente": 0,
+        "incorrecto": 42
+      },
+      "lineas.*.importe": {
+        "n": 144,
+        "acierto": 1.0,
+        "ausente": 0,
+        "incorrecto": 0
+      },
+      "lineas.*.precio": {
+        "n": 144,
+        "acierto": 0.708333,
+        "ausente": 0,
+        "incorrecto": 42
+      },
+      "lineas.numero": {
+        "n": 24,
+        "acierto": 1.0,
+        "ausente": 0,
+        "incorrecto": 0
+      },
+      "numero": {
+        "n": 24,
+        "acierto": 1.0,
+        "ausente": 0,
+        "incorrecto": 0
+      },
+      "receptor.nif": {
+        "n": 18,
+        "acierto": 1.0,
+        "ausente": 0,
+        "incorrecto": 0
+      },
+      "retencion.importe": {
+        "n": 6,
+        "acierto": 1.0,
+        "ausente": 0,
+        "incorrecto": 0
+      },
+      "total": {
+        "n": 24,
+        "acierto": 1.0,
+        "ausente": 0,
+        "incorrecto": 0
+      },
+      "total_iva": {
+        "n": 24,
+        "acierto": 1.0,
+        "ausente": 0,
+        "incorrecto": 0
+      }
+    }
+  },
+  "contrastes_pareados": {
+    "nube_menos_local_27_nov": {
+      "global": {
+        "ambos_bien": 33749,
+        "solo_nube": 372,
+        "solo_local_27_nov": 630,
+        "ambos_mal": 103,
+        "mcnemar_p": 3.245196719206754e-16,
+        "pares": 114,
+        "victorias": {
+          "empate": 43,
+          "local_27_nov": 32,
+          "nube": 39
+        },
+        "wilcoxon": {
+          "n": 71,
+          "w": 1047.5,
+          "p": 0.18649200175666125
+        },
+        "bootstrap": {
+          "diferencia": -0.007402,
+          "ic95": [
+            -0.011744,
+            -0.003659
+          ]
+        }
+      },
+      "numeros": {
+        "ambos_bien": 3852,
+        "solo_nube": 103,
+        "solo_local_27_nov": 164,
+        "ambos_mal": 27,
+        "mcnemar_p": 0.00022734740883523325,
+        "pares": 114,
+        "victorias": {
+          "empate": 53,
+          "local_27_nov": 35,
+          "nube": 26
+        },
+        "wilcoxon": {
+          "n": 61,
+          "w": 821.5,
+          "p": 0.37236058016197526
+        },
+        "bootstrap": {
+          "diferencia": -0.014713,
+          "ic95": [
+            -0.032235,
+            0.003644
+          ]
+        }
+      },
+      "entidades_presentes": {
+        "ambos_bien": 2657,
+        "solo_nube": 30,
+        "solo_local_27_nov": 136,
+        "ambos_mal": 21,
+        "mcnemar_p": 2.5319096000045087e-17
+      }
+    },
+    "local_inicial_menos_local_27_nov": {
+      "global": {
+        "ambos_bien": 31168,
+        "solo_local_inicial": 163,
+        "solo_local_27_nov": 3211,
+        "ambos_mal": 312,
+        "mcnemar_p": 0.0,
+        "pares": 114,
+        "victorias": {
+          "local_27_nov": 110,
+          "empate": 2,
+          "local_inicial": 2
+        },
+        "wilcoxon": {
+          "n": 112,
+          "w": 3.0,
+          "p": 4.4370973461924054e-20
+        },
+        "bootstrap": {
+          "diferencia": -0.087451,
+          "ic95": [
+            -0.109194,
+            -0.069159
+          ]
+        }
+      },
+      "numeros": {
+        "ambos_bien": 3378,
+        "solo_local_inicial": 15,
+        "solo_local_27_nov": 638,
+        "ambos_mal": 115,
+        "mcnemar_p": 5.964643820390245e-167,
+        "pares": 114,
+        "victorias": {
+          "local_27_nov": 104,
+          "empate": 9,
+          "local_inicial": 1
+        },
+        "wilcoxon": {
+          "n": 105,
+          "w": 28.5,
+          "p": 1.2673639162594892e-18
+        },
+        "bootstrap": {
+          "diferencia": -0.150265,
+          "ic95": [
+            -0.182261,
+            -0.116893
+          ]
+        }
+      },
+      "entidades_presentes": {
+        "ambos_bien": 2595,
+        "solo_local_inicial": 23,
+        "solo_local_27_nov": 198,
+        "ambos_mal": 28,
+        "mcnemar_p": 6.6061859211e-36
+      }
+    },
+    "local_iva_verificado_menos_local_27_nov": {
+      "global": {
+        "ambos_bien": 32272,
+        "solo_local_iva_verificado": 166,
+        "solo_local_27_nov": 2107,
+        "ambos_mal": 309,
+        "mcnemar_p": 0.0,
+        "pares": 114,
+        "victorias": {
+          "local_27_nov": 108,
+          "empate": 2,
+          "local_iva_verificado": 4
+        },
+        "wilcoxon": {
+          "n": 112,
+          "w": 25.5,
+          "p": 8.096385069193648e-20
+        },
+        "bootstrap": {
+          "diferencia": -0.055689,
+          "ic95": [
+            -0.078498,
+            -0.039757
+          ]
+        }
+      },
+      "numeros": {
+        "ambos_bien": 3442,
+        "solo_local_iva_verificado": 16,
+        "solo_local_27_nov": 574,
+        "ambos_mal": 114,
+        "mcnemar_p": 4.2605291466586587e-147,
+        "pares": 114,
+        "victorias": {
+          "local_27_nov": 101,
+          "empate": 10,
+          "local_iva_verificado": 3
+        },
+        "wilcoxon": {
+          "n": 104,
+          "w": 53.0,
+          "p": 3.675080438518303e-18
+        },
+        "bootstrap": {
+          "diferencia": -0.134588,
+          "ic95": [
+            -0.173878,
+            -0.095023
+          ]
+        }
+      },
+      "entidades_presentes": {
+        "ambos_bien": 2633,
+        "solo_local_iva_verificado": 24,
+        "solo_local_27_nov": 160,
+        "ambos_mal": 27,
+        "mcnemar_p": 7.291619358399415e-26
+      }
+    }
+  },
+  "series_graficas_por_calidad": {
+    "calidades": [
+      "limpia",
+      "escaneo",
+      "fotocopia",
+      "foto",
+      "escaneo_malo",
+      "fax"
     ],
-    "pdf_con_mas_aciertos": {
-      "Original": 39,
-      "Offline 27 nov": 32,
-      "empates": 43
+    "palabras_en_su_sitio": {
+      "nube": [
+        0.99518,
+        0.998106,
+        0.997934,
+        0.998451,
+        0.972112,
+        0.912033
+      ],
+      "local_inicial": [
+        0.910828,
+        0.941298,
+        0.940609,
+        0.943019,
+        0.83078,
+        0.826993
+      ],
+      "local_iva_verificado": [
+        0.974522,
+        0.961783,
+        0.968325,
+        0.963161,
+        0.8492,
+        0.867103
+      ],
+      "local_27_nov": [
+        0.996041,
+        0.994147,
+        0.993114,
+        0.993975,
+        0.974006,
+        0.966948
+      ]
+    },
+    "palabras_solo_letras": {
+      "nube": [
+        0.99541,
+        0.998404,
+        0.998404,
+        0.998803,
+        0.979445,
+        0.922171
+      ],
+      "local_inicial": [
+        0.91359,
+        0.953303,
+        0.946917,
+        0.951507,
+        0.856117,
+        0.837956
+      ],
+      "local_iva_verificado": [
+        0.982239,
+        0.975055,
+        0.97745,
+        0.97286,
+        0.876671,
+        0.882259
+      ],
+      "local_27_nov": [
+        0.99561,
+        0.994612,
+        0.993614,
+        0.994612,
+        0.980243,
+        0.97286
+      ]
+    },
+    "numeros": {
+      "nube": [
+        0.992764,
+        0.995658,
+        0.994211,
+        0.995658,
+        0.914616,
+        0.83068
+      ],
+      "local_inicial": [
+        0.878437,
+        0.856729,
+        0.88712,
+        0.881331,
+        0.665702,
+        0.740955
+      ],
+      "local_iva_verificado": [
+        0.916064,
+        0.869754,
+        0.898698,
+        0.891462,
+        0.671491,
+        0.756874
+      ],
+      "local_27_nov": [
+        0.998553,
+        0.98987,
+        0.988423,
+        0.988423,
+        0.926194,
+        0.920405
+      ]
+    },
+    "entidades_presentes": {
+      "nube": [
+        0.989451,
+        0.993671,
+        0.991561,
+        0.993671,
+        0.905063,
+        0.795359
+      ],
+      "local_inicial": [
+        0.970464,
+        0.978903,
+        0.972574,
+        0.983122,
+        0.867089,
+        0.751055
+      ],
+      "local_iva_verificado": [
+        0.99789,
+        0.985232,
+        0.985232,
+        0.993671,
+        0.877637,
+        0.765823
+      ],
+      "local_27_nov": [
+        1.0,
+        1.0,
+        0.99789,
+        1.0,
+        0.976793,
+        0.917722
+      ]
+    },
+    "facturas_campos_json": {
+      "nube": [
+        0.829268,
+        0.788618,
+        0.829268,
+        0.829268,
+        0.845528,
+        0.813008
+      ],
+      "local_inicial": [
+        0.707317,
+        0.707317,
+        0.707317,
+        0.707317,
+        0.630252,
+        0.621849
+      ],
+      "local_iva_verificado": [
+        0.869919,
+        0.869919,
+        0.869919,
+        0.869919,
+        0.780488,
+        0.747967
+      ],
+      "local_27_nov": [
+        0.869919,
+        0.869919,
+        0.869919,
+        0.869919,
+        0.861789,
+        0.869919
+      ]
     }
   }
 }

@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="620" viewBox="0 0 1120 620" role="img" aria-labelledby="t1 d1">
+<title id="t1">Acierto según calidad de imagen (114 PDF sintéticos)</title>
+<desc id="d1">Gráficas de líneas de cuatro paneles por calidad de imagen (Limpia, Escaneo, Fotocopia, Foto, Escaneo malo y Fax) comparando Nube (3 nov), Local inicial (3 nov), Local + IVA (6 nov) y Local 27 nov (GPU + GLM-OCR) en palabras correctas en posición exacta, palabras de solo letras, números y entidades presentes.</desc>
+<rect x="0.5" y="0.5" width="1119" height="619" rx="12" fill="#f6f7f9" stroke="#dfe3ec" stroke-width="1"/>
+<text x="20" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#111827">Acierto según calidad de imagen (114 PDF sintéticos)</text>
+<g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#374151">
+  <line x1="20.0" y1="60.0" x2="44.0" y2="60.0" stroke="#10b981" stroke-width="2.5"/>
+  <circle cx="32.0" cy="60.0" r="3.8" fill="#10b981" stroke="#f6f7f9" stroke-width="1.3"/>
+  <text x="51.0" y="64.2">Nube (3 nov)</text>
+  <line x1="160.0" y1="60.0" x2="184.0" y2="60.0" stroke="#f59e0b" stroke-width="1.75" stroke-dasharray="4 3"/>
+  <circle cx="172.0" cy="60.0" r="3.5" fill="#f59e0b" stroke="#f6f7f9" stroke-width="1.3"/>
+  <text x="191.0" y="64.2">Local inicial (3 nov)</text>
+  <line x1="345.0" y1="60.0" x2="369.0" y2="60.0" stroke="#a855f7" stroke-width="1.75" stroke-dasharray="4 3"/>
+  <circle cx="357.0" cy="60.0" r="3.5" fill="#a855f7" stroke="#f6f7f9" stroke-width="1.3"/>
+  <text x="376.0" y="64.2">Local + IVA (6 nov)</text>
+  <line x1="525.0" y1="60.0" x2="549.0" y2="60.0" stroke="#3b82f6" stroke-width="3.0"/>
+  <circle cx="537.0" cy="60.0" r="4.6" fill="#3b82f6" stroke="#f6f7f9" stroke-width="1.3"/>
+  <text x="556.0" y="64.2" font-weight="600" fill="#111827">Local 27 nov (GPU + GLM-OCR)</text>
+</g>
+<rect x="16.0" y="82.0" width="536.0" height="254.0" rx="10" fill="#ffffff" stroke="#dfe3ec" stroke-width="1"/>
+<text x="34.0" y="108.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#111827">Palabras correctas (posición exacta)</text>
+<line x1="68.0" x2="526.0" y1="302.00" y2="302.00" stroke="#dfe3ec" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="60.0" y="306.00" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="end">75%</text>
+<line x1="68.0" x2="526.0" y1="258.00" y2="258.00" stroke="#dfe3ec" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="60.0" y="262.00" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="end">81%</text>
+<line x1="68.0" x2="526.0" y1="214.00" y2="214.00" stroke="#dfe3ec" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="60.0" y="218.00" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="end">88%</text>
+<line x1="68.0" x2="526.0" y1="170.00" y2="170.00" stroke="#dfe3ec" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="60.0" y="174.00" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="end">94%</text>
+<line x1="68.0" x2="526.0" y1="126.00" y2="126.00" stroke="#dfe3ec" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="60.0" y="130.00" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="end">100%</text>
+<text x="68.00" y="324.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Limpia</text>
+<text x="159.60" y="324.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Escaneo</text>
+<text x="251.20" y="324.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Fotocopia</text>
+<text x="342.80" y="324.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Foto</text>
+<text x="434.40" y="324.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Escaneo malo</text>
+<text x="526.00" y="324.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Fax</text>
+<polyline points="68.00,188.78 159.60,167.33 251.20,167.81 342.80,166.11 434.40,245.13 526.00,247.80" fill="none" stroke="#f59e0b" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="68.00" cy="188.78" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="159.60" cy="167.33" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="251.20" cy="167.81" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="342.80" cy="166.11" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="434.40" cy="245.13" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="526.00" cy="247.80" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<polyline points="68.00,143.94 159.60,152.90 251.20,148.30 342.80,151.93 434.40,232.16 526.00,219.56" fill="none" stroke="#a855f7" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="68.00" cy="143.94" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="159.60" cy="152.90" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="251.20" cy="148.30" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="342.80" cy="151.93" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="434.40" cy="232.16" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="526.00" cy="219.56" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<polyline points="68.00,129.39 159.60,127.33 251.20,127.45 342.80,127.09 434.40,145.63 526.00,187.93" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="68.00" cy="129.39" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="159.60" cy="127.33" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="251.20" cy="127.45" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="342.80" cy="127.09" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="434.40" cy="145.63" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="526.00" cy="187.93" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<polyline points="68.00,128.79 159.60,130.12 251.20,130.85 342.80,130.24 434.40,144.30 526.00,149.27" fill="none" stroke="#3b82f6" stroke-width="3.0" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="68.00" cy="128.79" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="159.60" cy="130.12" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="251.20" cy="130.85" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="342.80" cy="130.24" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="434.40" cy="144.30" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="526.00" cy="149.27" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="568.0" y="82.0" width="536.0" height="254.0" rx="10" fill="#ffffff" stroke="#dfe3ec" stroke-width="1"/>
+<text x="586.0" y="108.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#111827">Palabras de solo letras</text>
+<line x1="620.0" x2="1078.0" y1="302.00" y2="302.00" stroke="#dfe3ec" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="612.0" y="306.00" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="end">75%</text>
+<line x1="620.0" x2="1078.0" y1="258.00" y2="258.00" stroke="#dfe3ec" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="612.0" y="262.00" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="end">81%</text>
+<line x1="620.0" x2="1078.0" y1="214.00" y2="214.00" stroke="#dfe3ec" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="612.0" y="218.00" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="end">88%</text>
+<line x1="620.0" x2="1078.0" y1="170.00" y2="170.00" stroke="#dfe3ec" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="612.0" y="174.00" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="end">94%</text>
+<line x1="620.0" x2="1078.0" y1="126.00" y2="126.00" stroke="#dfe3ec" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="612.0" y="130.00" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="end">100%</text>
+<text x="620.00" y="324.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Limpia</text>
+<text x="711.60" y="324.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Escaneo</text>
+<text x="803.20" y="324.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Fotocopia</text>
+<text x="894.80" y="324.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Foto</text>
+<text x="986.40" y="324.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Escaneo malo</text>
+<text x="1078.00" y="324.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Fax</text>
+<polyline points="620.00,186.83 711.60,158.87 803.20,163.37 894.80,160.14 986.40,227.29 1078.00,240.08" fill="none" stroke="#f59e0b" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="620.00" cy="186.83" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="711.60" cy="158.87" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="803.20" cy="163.37" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="894.80" cy="160.14" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="986.40" cy="227.29" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="1078.00" cy="240.08" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<polyline points="620.00,138.50 711.60,143.56 803.20,141.88 894.80,145.11 986.40,212.82 1078.00,208.89" fill="none" stroke="#a855f7" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="620.00" cy="138.50" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="711.60" cy="143.56" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="803.20" cy="141.88" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="894.80" cy="145.11" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="986.40" cy="212.82" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="1078.00" cy="208.89" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<polyline points="620.00,129.23 711.60,127.12 803.20,127.12 894.80,126.84 986.40,140.47 1078.00,180.79" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="620.00" cy="129.23" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="711.60" cy="127.12" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="803.20" cy="127.12" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="894.80" cy="126.84" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="986.40" cy="140.47" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="1078.00" cy="180.79" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<polyline points="620.00,129.09 711.60,129.79 803.20,130.50 894.80,129.79 986.40,139.91 1078.00,145.11" fill="none" stroke="#3b82f6" stroke-width="3.0" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="620.00" cy="129.09" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="711.60" cy="129.79" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="803.20" cy="130.50" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="894.80" cy="129.79" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="986.40" cy="139.91" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="1078.00" cy="145.11" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="16.0" y="350.0" width="536.0" height="254.0" rx="10" fill="#ffffff" stroke="#dfe3ec" stroke-width="1"/>
+<text x="34.0" y="376.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#111827">Números (palabras con cifra)</text>
+<line x1="68.0" x2="526.0" y1="570.00" y2="570.00" stroke="#dfe3ec" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="60.0" y="574.00" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="end">60%</text>
+<line x1="68.0" x2="526.0" y1="526.00" y2="526.00" stroke="#dfe3ec" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="60.0" y="530.00" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="end">70%</text>
+<line x1="68.0" x2="526.0" y1="482.00" y2="482.00" stroke="#dfe3ec" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="60.0" y="486.00" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="end">80%</text>
+<line x1="68.0" x2="526.0" y1="438.00" y2="438.00" stroke="#dfe3ec" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="60.0" y="442.00" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="end">90%</text>
+<line x1="68.0" x2="526.0" y1="394.00" y2="394.00" stroke="#dfe3ec" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="60.0" y="398.00" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="end">100%</text>
+<text x="68.00" y="592.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Limpia</text>
+<text x="159.60" y="592.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Escaneo</text>
+<text x="251.20" y="592.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Fotocopia</text>
+<text x="342.80" y="592.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Foto</text>
+<text x="434.40" y="592.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Escaneo malo</text>
+<text x="526.00" y="592.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Fax</text>
+<polyline points="68.00,447.49 159.60,457.04 251.20,443.67 342.80,446.21 434.40,541.09 526.00,507.98" fill="none" stroke="#f59e0b" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="68.00" cy="447.49" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="159.60" cy="457.04" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="251.20" cy="443.67" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="342.80" cy="446.21" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="434.40" cy="541.09" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="526.00" cy="507.98" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<polyline points="68.00,430.93 159.60,451.31 251.20,438.57 342.80,441.76 434.40,538.54 526.00,500.98" fill="none" stroke="#a855f7" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="68.00" cy="430.93" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="159.60" cy="451.31" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="251.20" cy="438.57" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="342.80" cy="441.76" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="434.40" cy="538.54" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="526.00" cy="500.98" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<polyline points="68.00,397.18 159.60,395.91 251.20,396.55 342.80,395.91 434.40,431.57 526.00,468.50" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="68.00" cy="397.18" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="159.60" cy="395.91" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="251.20" cy="396.55" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="342.80" cy="395.91" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="434.40" cy="431.57" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="526.00" cy="468.50" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<polyline points="68.00,394.64 159.60,398.46 251.20,399.09 342.80,399.09 434.40,426.47 526.00,429.02" fill="none" stroke="#3b82f6" stroke-width="3.0" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="68.00" cy="394.64" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="159.60" cy="398.46" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="251.20" cy="399.09" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="342.80" cy="399.09" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="434.40" cy="426.47" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="526.00" cy="429.02" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<rect x="568.0" y="350.0" width="536.0" height="254.0" rx="10" fill="#ffffff" stroke="#dfe3ec" stroke-width="1"/>
+<text x="586.0" y="376.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#111827">Entidades presentes (fechas, importes, NIF, IBAN…)</text>
+<line x1="620.0" x2="1078.0" y1="570.00" y2="570.00" stroke="#dfe3ec" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="612.0" y="574.00" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="end">70%</text>
+<line x1="620.0" x2="1078.0" y1="526.00" y2="526.00" stroke="#dfe3ec" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="612.0" y="530.00" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="end">78%</text>
+<line x1="620.0" x2="1078.0" y1="482.00" y2="482.00" stroke="#dfe3ec" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="612.0" y="486.00" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="end">85%</text>
+<line x1="620.0" x2="1078.0" y1="438.00" y2="438.00" stroke="#dfe3ec" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="612.0" y="442.00" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="end">93%</text>
+<line x1="620.0" x2="1078.0" y1="394.00" y2="394.00" stroke="#dfe3ec" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="612.0" y="398.00" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="end">100%</text>
+<text x="620.00" y="592.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Limpia</text>
+<text x="711.60" y="592.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Escaneo</text>
+<text x="803.20" y="592.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Fotocopia</text>
+<text x="894.80" y="592.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Foto</text>
+<text x="986.40" y="592.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Escaneo malo</text>
+<text x="1078.00" y="592.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5b6475" text-anchor="middle">Fax</text>
+<polyline points="620.00,411.33 711.60,406.38 803.20,410.09 894.80,403.90 986.40,471.97 1078.00,540.05" fill="none" stroke="#f59e0b" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="620.00" cy="411.33" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="711.60" cy="406.38" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="803.20" cy="410.09" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="894.80" cy="403.90" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="986.40" cy="471.97" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="1078.00" cy="540.05" r="3.5" fill="#f59e0b" stroke="#ffffff" stroke-width="1.5"/>
+<polyline points="620.00,395.24 711.60,402.66 803.20,402.66 894.80,397.71 986.40,465.79 1078.00,531.38" fill="none" stroke="#a855f7" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="620.00" cy="395.24" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="711.60" cy="402.66" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="803.20" cy="402.66" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="894.80" cy="397.71" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="986.40" cy="465.79" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="1078.00" cy="531.38" r="3.5" fill="#a855f7" stroke="#ffffff" stroke-width="1.5"/>
+<polyline points="620.00,400.19 711.60,397.71 803.20,398.95 894.80,397.71 986.40,449.70 1078.00,514.06" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="620.00" cy="400.19" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="711.60" cy="397.71" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="803.20" cy="398.95" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="894.80" cy="397.71" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="986.40" cy="449.70" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="1078.00" cy="514.06" r="3.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/>
+<polyline points="620.00,394.00 711.60,394.00 803.20,395.24 894.80,394.00 986.40,407.61 1078.00,442.27" fill="none" stroke="#3b82f6" stroke-width="3.0" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="620.00" cy="394.00" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="711.60" cy="394.00" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="803.20" cy="395.24" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="894.80" cy="394.00" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="986.40" cy="407.61" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="1078.00" cy="442.27" r="4.6" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
+</svg>
