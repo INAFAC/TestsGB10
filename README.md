@@ -15,8 +15,7 @@ En las pruebas de conversación, cada ficha indica el límite configurado de sol
 | Comparación | Qué responde |
 |---|---|
 | [Lector OCR: PP-OCRv6 frente a Unlimited OCR 2](comparaciones/ocr-pp-ocrv6-vs-unlimited-ocr-2/README.md) | ¿Cuántos importes, fechas e identificadores reconoce cada lector en cuatro calidades de escaneo? |
-| [Servicio completo: nube (Azure + Claude) frente al GB10 (PP-OCRv6 + Qwen)](comparaciones/documentos-azure-claude-vs-pp-ocrv6-qwen/README.md) | ¿Cuánto texto y cuántos datos de factura acierta cada uno según la calidad del escaneo? Incluye dos fallos del servicio local encontrados y corregidos. |
-| [DocIntel original frente a Offline del 27 de noviembre](comparaciones/docintel-original-vs-offline-27-noviembre/README.md) | ¿En qué mejoró Offline sobre las mismas imágenes? Cuatro series comparadas en campos de factura, palabras y cifras. |
+| [DocIntel original frente a DocIntel Offline](comparaciones/documentos-azure-claude-vs-pp-ocrv6-qwen/README.md) | Exactitud en texto y campos de factura según la calidad de imagen. [Actualización del 27 de noviembre](comparaciones/documentos-azure-claude-vs-pp-ocrv6-qwen/README.md#resultados-del-27-de-noviembre) sobre los mismos 114 PDF sintéticos. |
 | [Tiempos de procesamiento en la nube y en el GB10](comparaciones/tiempos-documentos-nube-vs-gb10/README.md) | ¿Cuánto cambia la espera según el formato, la longitud y los envíos simultáneos? |
 | [Concurrencia entre documentos en el GB10](comparaciones/concurrencia-documental-gb10/README.md) | ¿Cuántos ficheros terminan por hora y cuánto espera una factura detrás de un escaneado de 300 páginas? |
 | [OCR en CPU, GPU y con GLM-OCR](comparaciones/ocr-cpu-gpu-y-glm/README.md) | ¿Cuánto acelera la GPU y qué errores quedan en las páginas que pasan sin revisión? |
