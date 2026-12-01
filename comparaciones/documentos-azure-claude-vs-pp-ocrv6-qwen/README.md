@@ -1,6 +1,6 @@
 # ¿Cuánto se acerca el servicio local del GB10 al de la nube? Escritos y facturas escaneados
 
-[Volver al inicio](../../README.md)
+[Volver al inicio](../../README.md) · [Comparación del 27 de noviembre sobre las mismas imágenes](../docintel-original-vs-offline-27-noviembre/README.md)
 
 ## Resumen en 30 segundos
 

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="530" viewBox="0 0 950 530" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Valores recuperados y cifras inventadas</title>
+<desc id="descripcion">Valores completos presentes. 2.844 valores de referencia. Original 94,48 %, Offline 3 nov 92,05 %, Offline IVA 6 nov 93,42 %, Offline 27 nov 98,21 %. Importes completos presentes. 678 importes de referencia. Original 90,12 %, Offline 3 nov 87,17 %, Offline IVA 6 nov 88,05 %, Offline 27 nov 95,28 %. Cifras inventadas. Total en los 114 PDF · menos es mejor. Original 184, Offline 3 nov 309, Offline IVA 6 nov 306, Offline 27 nov 109. PDF con cifras inventadas. Total en los 114 PDF · menos es mejor. Original 48, Offline 3 nov 57, Offline IVA 6 nov 55, Offline 27 nov 30.</desc>
+<rect width="950" height="530" fill="white"/>
+<g font-family="sans-serif">
+<text x="26" y="35" fill="#213548" font-size="25" font-weight="bold">Valores recuperados y cifras inventadas</text>
+<text x="26" y="63" fill="#213548" font-size="16">Las dos primeras gráficas muestran porcentajes. Las dos últimas muestran recuentos.</text>
+<text x="26" y="100" fill="#213548" font-size="19" font-weight="bold">Valores completos presentes</text>
+<text x="26" y="121" fill="#455b68" font-size="14">2.844 valores de referencia</text>
+<path d="M 158 140 v 117" stroke="#c6d1d7"/>
+<text x="158" y="277" fill="#455b68" font-size="13" text-anchor="middle">0 %</text>
+<path d="M 266.5 140 v 117" stroke="#c6d1d7"/>
+<text x="266.5" y="277" fill="#455b68" font-size="13" text-anchor="middle">50 %</text>
+<path d="M 375 140 v 117" stroke="#c6d1d7"/>
+<text x="375" y="277" fill="#455b68" font-size="13" text-anchor="middle">100 %</text>
+<text x="26" y="153" fill="#213548" font-size="15">Original</text>
+<rect x="158" y="140" width="205.022" height="15" fill="#344b60"/>
+<text x="455" y="153" fill="#213548" font-size="15" text-anchor="end">94,48 %</text>
+<text x="26" y="185" fill="#213548" font-size="15">Offline 3 nov</text>
+<rect x="158" y="172" width="199.748" height="15" fill="#698494"/>
+<text x="455" y="185" fill="#213548" font-size="15" text-anchor="end">92,05 %</text>
+<text x="26" y="217" fill="#213548" font-size="15">Offline IVA 6 nov</text>
+<rect x="158" y="204" width="202.721" height="15" fill="#3d7481"/>
+<text x="455" y="217" fill="#213548" font-size="15" text-anchor="end">93,42 %</text>
+<text x="26" y="249" fill="#213548" font-size="15" font-weight="bold">Offline 27 nov</text>
+<rect x="158" y="236" width="213.116" height="15" fill="#00705e"/>
+<text x="455" y="249" fill="#213548" font-size="15" font-weight="bold" text-anchor="end">98,21 %</text>
+<text x="496" y="100" fill="#213548" font-size="19" font-weight="bold">Importes completos presentes</text>
+<text x="496" y="121" fill="#455b68" font-size="14">678 importes de referencia</text>
+<path d="M 628 140 v 117" stroke="#c6d1d7"/>
+<text x="628" y="277" fill="#455b68" font-size="13" text-anchor="middle">0 %</text>
+<path d="M 736.5 140 v 117" stroke="#c6d1d7"/>
+<text x="736.5" y="277" fill="#455b68" font-size="13" text-anchor="middle">50 %</text>
+<path d="M 845 140 v 117" stroke="#c6d1d7"/>
+<text x="845" y="277" fill="#455b68" font-size="13" text-anchor="middle">100 %</text>
+<text x="496" y="153" fill="#213548" font-size="15">Original</text>
+<rect x="628" y="140" width="195.560" height="15" fill="#344b60"/>
+<text x="925" y="153" fill="#213548" font-size="15" text-anchor="end">90,12 %</text>
+<text x="496" y="185" fill="#213548" font-size="15">Offline 3 nov</text>
+<rect x="628" y="172" width="189.159" height="15" fill="#698494"/>
+<text x="925" y="185" fill="#213548" font-size="15" text-anchor="end">87,17 %</text>
+<text x="496" y="217" fill="#213548" font-size="15">Offline IVA 6 nov</text>
+<rect x="628" y="204" width="191.068" height="15" fill="#3d7481"/>
+<text x="925" y="217" fill="#213548" font-size="15" text-anchor="end">88,05 %</text>
+<text x="496" y="249" fill="#213548" font-size="15" font-weight="bold">Offline 27 nov</text>
+<rect x="628" y="236" width="206.758" height="15" fill="#00705e"/>
+<text x="925" y="249" fill="#213548" font-size="15" font-weight="bold" text-anchor="end">95,28 %</text>
+<text x="26" y="332" fill="#213548" font-size="19" font-weight="bold">Cifras inventadas</text>
+<text x="26" y="353" fill="#455b68" font-size="14">Total en los 114 PDF · menos es mejor</text>
+<path d="M 158 372 v 117" stroke="#c6d1d7"/>
+<text x="158" y="509" fill="#455b68" font-size="13" text-anchor="middle">0</text>
+<path d="M 266.5 372 v 117" stroke="#c6d1d7"/>
+<text x="266.5" y="509" fill="#455b68" font-size="13" text-anchor="middle">175</text>
+<path d="M 375 372 v 117" stroke="#c6d1d7"/>
+<text x="375" y="509" fill="#455b68" font-size="13" text-anchor="middle">350</text>
+<text x="26" y="385" fill="#213548" font-size="15">Original</text>
+<rect x="158" y="372" width="114.080" height="15" fill="#344b60"/>
+<text x="455" y="385" fill="#213548" font-size="15" text-anchor="end">184</text>
+<text x="26" y="417" fill="#213548" font-size="15">Offline 3 nov</text>
+<rect x="158" y="404" width="191.580" height="15" fill="#698494"/>
+<text x="455" y="417" fill="#213548" font-size="15" text-anchor="end">309</text>
+<text x="26" y="449" fill="#213548" font-size="15">Offline IVA 6 nov</text>
+<rect x="158" y="436" width="189.720" height="15" fill="#3d7481"/>
+<text x="455" y="449" fill="#213548" font-size="15" text-anchor="end">306</text>
+<text x="26" y="481" fill="#213548" font-size="15" font-weight="bold">Offline 27 nov</text>
+<rect x="158" y="468" width="67.580" height="15" fill="#00705e"/>
+<text x="455" y="481" fill="#213548" font-size="15" font-weight="bold" text-anchor="end">109</text>
+<text x="496" y="332" fill="#213548" font-size="19" font-weight="bold">PDF con cifras inventadas</text>
+<text x="496" y="353" fill="#455b68" font-size="14">Total en los 114 PDF · menos es mejor</text>
+<path d="M 628 372 v 117" stroke="#c6d1d7"/>
+<text x="628" y="509" fill="#455b68" font-size="13" text-anchor="middle">0</text>
+<path d="M 736.5 372 v 117" stroke="#c6d1d7"/>
+<text x="736.5" y="509" fill="#455b68" font-size="13" text-anchor="middle">57</text>
+<path d="M 845 372 v 117" stroke="#c6d1d7"/>
+<text x="845" y="509" fill="#455b68" font-size="13" text-anchor="middle">114</text>
+<text x="496" y="385" fill="#213548" font-size="15">Original</text>
+<rect x="628" y="372" width="91.368" height="15" fill="#344b60"/>
+<text x="925" y="385" fill="#213548" font-size="15" text-anchor="end">48</text>
+<text x="496" y="417" fill="#213548" font-size="15">Offline 3 nov</text>
+<rect x="628" y="404" width="108.500" height="15" fill="#698494"/>
+<text x="925" y="417" fill="#213548" font-size="15" text-anchor="end">57</text>
+<text x="496" y="449" fill="#213548" font-size="15">Offline IVA 6 nov</text>
+<rect x="628" y="436" width="104.693" height="15" fill="#3d7481"/>
+<text x="925" y="449" fill="#213548" font-size="15" text-anchor="end">55</text>
+<text x="496" y="481" fill="#213548" font-size="15" font-weight="bold">Offline 27 nov</text>
+<rect x="628" y="468" width="57.105" height="15" fill="#00705e"/>
+<text x="925" y="481" fill="#213548" font-size="15" font-weight="bold" text-anchor="end">30</text>
+</g>
+</svg>

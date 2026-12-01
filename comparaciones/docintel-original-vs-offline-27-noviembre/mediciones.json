@@ -1,0 +1,348 @@
+{
+  "campos_de_factura": [
+    {
+      "indicador": "todos",
+      "titulo": "Todos los campos",
+      "unidad": "comprobaciones",
+      "referencias": 738,
+      "series": {
+        "Original": {
+          "aciertos": 607,
+          "porcentaje": 82.25
+        },
+        "Offline 3 nov": {
+          "aciertos": 497,
+          "porcentaje": 67.34
+        },
+        "Offline IVA 6 nov": {
+          "aciertos": 616,
+          "porcentaje": 83.47
+        },
+        "Offline 27 nov": {
+          "aciertos": 641,
+          "porcentaje": 86.86
+        }
+      }
+    },
+    {
+      "indicador": "numero",
+      "titulo": "Número de factura",
+      "unidad": "comprobaciones",
+      "referencias": 24,
+      "series": {
+        "Original": {
+          "aciertos": 18,
+          "porcentaje": 75.0
+        },
+        "Offline 3 nov": {
+          "aciertos": 21,
+          "porcentaje": 87.5
+        },
+        "Offline IVA 6 nov": {
+          "aciertos": 23,
+          "porcentaje": 95.83
+        },
+        "Offline 27 nov": {
+          "aciertos": 24,
+          "porcentaje": 100.0
+        }
+      }
+    },
+    {
+      "indicador": "total_iva",
+      "titulo": "Total de IVA",
+      "unidad": "comprobaciones",
+      "referencias": 24,
+      "series": {
+        "Original": {
+          "aciertos": 23,
+          "porcentaje": 95.83
+        },
+        "Offline 3 nov": {
+          "aciertos": 5,
+          "porcentaje": 20.83
+        },
+        "Offline IVA 6 nov": {
+          "aciertos": 21,
+          "porcentaje": 87.5
+        },
+        "Offline 27 nov": {
+          "aciertos": 24,
+          "porcentaje": 100.0
+        }
+      }
+    },
+    {
+      "indicador": "recargo",
+      "titulo": "Recargo de equivalencia",
+      "unidad": "comprobaciones",
+      "referencias": 18,
+      "series": {
+        "Original": {
+          "aciertos": 15,
+          "porcentaje": 83.33
+        },
+        "Offline 3 nov": {
+          "aciertos": 0,
+          "porcentaje": 0.0
+        },
+        "Offline IVA 6 nov": {
+          "aciertos": 12,
+          "porcentaje": 66.67
+        },
+        "Offline 27 nov": {
+          "aciertos": 18,
+          "porcentaje": 100.0
+        }
+      }
+    }
+  ],
+  "lectura_en_posicion": [
+    {
+      "indicador": "palabras",
+      "titulo": "Todas las palabras",
+      "unidad": "palabras",
+      "referencias": 34854,
+      "series": {
+        "Original": {
+          "aciertos": 34121,
+          "porcentaje": 97.9
+        },
+        "Offline 3 nov": {
+          "aciertos": 31331,
+          "porcentaje": 89.89
+        },
+        "Offline IVA 6 nov": {
+          "aciertos": 32438,
+          "porcentaje": 93.07
+        },
+        "Offline 27 nov": {
+          "aciertos": 34379,
+          "porcentaje": 98.64
+        }
+      }
+    },
+    {
+      "indicador": "con_cifra",
+      "titulo": "Palabras con alguna cifra",
+      "unidad": "palabras",
+      "referencias": 4146,
+      "series": {
+        "Original": {
+          "aciertos": 3955,
+          "porcentaje": 95.39
+        },
+        "Offline 3 nov": {
+          "aciertos": 3393,
+          "porcentaje": 81.84
+        },
+        "Offline IVA 6 nov": {
+          "aciertos": 3458,
+          "porcentaje": 83.41
+        },
+        "Offline 27 nov": {
+          "aciertos": 4016,
+          "porcentaje": 96.86
+        }
+      }
+    },
+    {
+      "indicador": "con_tilde",
+      "titulo": "Palabras con tilde o eñe",
+      "unidad": "palabras",
+      "referencias": 3678,
+      "series": {
+        "Original": {
+          "aciertos": 3364,
+          "porcentaje": 91.46
+        },
+        "Offline 3 nov": {
+          "aciertos": 3205,
+          "porcentaje": 87.14
+        },
+        "Offline IVA 6 nov": {
+          "aciertos": 3286,
+          "porcentaje": 89.34
+        },
+        "Offline 27 nov": {
+          "aciertos": 3561,
+          "porcentaje": 96.82
+        }
+      }
+    },
+    {
+      "indicador": "fax",
+      "titulo": "Palabras en los faxes",
+      "unidad": "palabras",
+      "referencias": 5809,
+      "series": {
+        "Original": {
+          "aciertos": 5298,
+          "porcentaje": 91.2
+        },
+        "Offline 3 nov": {
+          "aciertos": 4804,
+          "porcentaje": 82.7
+        },
+        "Offline IVA 6 nov": {
+          "aciertos": 5037,
+          "porcentaje": 86.71
+        },
+        "Offline 27 nov": {
+          "aciertos": 5617,
+          "porcentaje": 96.69
+        }
+      }
+    }
+  ],
+  "valores_en_el_texto": [
+    {
+      "indicador": "valores_presentes",
+      "titulo": "Valores completos presentes",
+      "unidad": "valores",
+      "referencias": 2844,
+      "series": {
+        "Original": {
+          "aciertos": 2687,
+          "porcentaje": 94.48
+        },
+        "Offline 3 nov": {
+          "aciertos": 2618,
+          "porcentaje": 92.05
+        },
+        "Offline IVA 6 nov": {
+          "aciertos": 2657,
+          "porcentaje": 93.42
+        },
+        "Offline 27 nov": {
+          "aciertos": 2793,
+          "porcentaje": 98.21
+        }
+      }
+    },
+    {
+      "indicador": "importes_presentes",
+      "titulo": "Importes completos presentes",
+      "unidad": "importes",
+      "referencias": 678,
+      "series": {
+        "Original": {
+          "aciertos": 611,
+          "porcentaje": 90.12
+        },
+        "Offline 3 nov": {
+          "aciertos": 591,
+          "porcentaje": 87.17
+        },
+        "Offline IVA 6 nov": {
+          "aciertos": 597,
+          "porcentaje": 88.05
+        },
+        "Offline 27 nov": {
+          "aciertos": 646,
+          "porcentaje": 95.28
+        }
+      }
+    },
+    {
+      "indicador": "cifras_inventadas",
+      "titulo": "Cifras inventadas",
+      "unidad": "recuento",
+      "series": {
+        "Original": 184,
+        "Offline 3 nov": 309,
+        "Offline IVA 6 nov": 306,
+        "Offline 27 nov": 109
+      }
+    },
+    {
+      "indicador": "pdf_con_cifras_inventadas",
+      "titulo": "PDF con cifras inventadas",
+      "unidad": "recuento",
+      "series": {
+        "Original": 48,
+        "Offline 3 nov": 57,
+        "Offline IVA 6 nov": 55,
+        "Offline 27 nov": 30
+      }
+    }
+  ],
+  "campos_de_factura_segun_puntuacion_del_ensayo": {
+    "Original": {
+      "correctas": 607,
+      "comprobaciones_puntuadas": 738,
+      "porcentaje": 82.25
+    },
+    "Offline 3 nov": {
+      "correctas": 497,
+      "comprobaciones_puntuadas": 730,
+      "porcentaje": 68.08
+    },
+    "Offline IVA 6 nov": {
+      "correctas": 616,
+      "comprobaciones_puntuadas": 738,
+      "porcentaje": 83.47
+    },
+    "Offline 27 nov": {
+      "correctas": 641,
+      "comprobaciones_puntuadas": 738,
+      "porcentaje": 86.86
+    }
+  },
+  "campos_correctos_por_calidad_porcentaje": {
+    "limpia": {
+      "Original": 82.93,
+      "Offline IVA 6 nov": 86.99,
+      "Offline 27 nov": 86.99
+    },
+    "escaneo": {
+      "Original": 78.86,
+      "Offline IVA 6 nov": 86.99,
+      "Offline 27 nov": 86.99
+    },
+    "fotocopia": {
+      "Original": 82.93,
+      "Offline IVA 6 nov": 86.99,
+      "Offline 27 nov": 86.99
+    },
+    "foto": {
+      "Original": 82.93,
+      "Offline IVA 6 nov": 86.99,
+      "Offline 27 nov": 86.99
+    },
+    "escaneo_malo": {
+      "Original": 84.55,
+      "Offline IVA 6 nov": 78.05,
+      "Offline 27 nov": 86.18
+    },
+    "fax": {
+      "Original": 81.3,
+      "Offline IVA 6 nov": 74.8,
+      "Offline 27 nov": 86.99
+    }
+  },
+  "tasa_de_error_por_palabra_porcentaje": {
+    "Original": 2.32,
+    "Offline 3 nov": 11.9,
+    "Offline IVA 6 nov": 8.97,
+    "Offline 27 nov": 5.86
+  },
+  "palabras_insertadas": {
+    "Original": 75,
+    "Offline 3 nov": 624,
+    "Offline IVA 6 nov": 711,
+    "Offline 27 nov": 1567
+  },
+  "diferencia_en_palabras_offline_27_nov_menos_original": {
+    "puntos_porcentuales": 0.74,
+    "intervalo_95_por_documento_fuente": [
+      0.37,
+      1.17
+    ],
+    "pdf_con_mas_aciertos": {
+      "Original": 39,
+      "Offline 27 nov": 32,
+      "empates": 43
+    }
+  }
+}
